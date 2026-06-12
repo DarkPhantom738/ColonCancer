@@ -1,0 +1,29 @@
+# Practical local environment for this Mac/Python 3.11 workspace.
+# StPedf recommends Python 3.9 with older pins; these versions are chosen to
+# install cleanly on Python 3.11 while preserving the same APIs used here.
+anndata>=0.10,<0.11
+scanpy>=1.10,<1.11
+pandas>=2.2,<2.3
+numpy>=1.26,<2.0
+scipy>=1.11,<1.14
+scikit-learn>=1.3,<1.6
+matplotlib>=3.8,<3.10
+seaborn>=0.13,<0.14
+igraph>=0.11,<0.12
+python-igraph>=0.11,<0.12
+leidenalg>=0.10,<0.11
+umap-learn>=0.5,<0.6
+gseapy>=1.1,<1.2
+plotly>=5,<7
+tqdm>=4.65,<5
+pillow>=10,<12
+scikit-image>=0.22,<0.26
+h5py>=3.10,<4
+pygam>=0.10,<0.11
+statsmodels>=0.14,<0.15
+ipywidgets>=8.1,<9
+POT>=0.9,<1.0
+gudhi>=3.10,<3.12
+torch>=2.12,<2.13
+torchvision>=0.27,<0.28
+torchaudio>=2.11,<2.12

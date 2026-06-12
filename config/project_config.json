@@ -1,0 +1,38 @@
+{
+  "data_dir": "data",
+  "results_dir": "results",
+  "stpedf_repo": "external/StPedf",
+  "geo_accession": "GSE225857",
+  "geo_tar_url": "http://ftp.ncbi.nlm.nih.gov/geo/series/GSE225nnn/GSE225857/suppl/GSE225857_RAW.tar",
+  "primary_samples": {
+    "GSM7058756_C1": "primary CRC sample 1",
+    "GSM7058757_C2": "primary CRC sample 2",
+    "GSM7058758_C3": "primary CRC sample 3",
+    "GSM7058759_C4": "primary CRC sample 4"
+  },
+  "liver_met_samples": {
+    "GSM7058760": "liver metastatic CRC sample 1",
+    "GSM7058761": "liver metastatic CRC sample 2"
+  },
+  "reference": {
+    "counts_hint": "GSM7058755_non_immune",
+    "meta_hint": "GSM7058755_non_immune"
+  },
+  "default_sample": "GSM7058756_C1",
+  "label_candidates": [
+    "cluster",
+    "cell_type",
+    "celltype",
+    "Cell_Type",
+    "cell_type_major",
+    "major_cell_type",
+    "annotation",
+    "Annotation",
+    "subtype",
+    "SubType",
+    "cell_subtype",
+    "seurat_clusters"
+  ],
+  "tumor_label_regex": "^Tu[0-9]+_|(tumou?r|malignan|cancer|carcinoma)",
+  "normal_label_regex": "(normal|fibro|endothelial|immune|t\\s*cell|b\\s*cell|myeloid|mast|plasma|stromal)"
+}
